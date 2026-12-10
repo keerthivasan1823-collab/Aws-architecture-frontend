@@ -8,7 +8,7 @@ function EmployeeList() {
     const [employees, setEmployees] = useState([]);
 
     const getEmployees = async () => {
-        const res = await axios.get(`${API}/employees`);
+        const res = await axios.get(`${API}/users`);
         setEmployees(res.data);
     };
 
@@ -20,7 +20,7 @@ function EmployeeList() {
 
         if (!window.confirm("Delete employee?")) return;
 
-        await axios.delete(`${API}/employees/${id}`);
+        await axios.delete(`${API}/users/${id}`);
 
         getEmployees();
     };

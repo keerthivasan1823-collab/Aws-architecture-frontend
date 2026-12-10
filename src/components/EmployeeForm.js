@@ -23,7 +23,7 @@ function EmployeeForm() {
         e.preventDefault();
 
         try {
-            await axios.post(`${API}/employees`, form);
+            await axios.post(`${API}/users`, form);
 
             alert("Employee Added Successfully");
 
